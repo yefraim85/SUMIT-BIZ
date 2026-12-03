@@ -1,0 +1,13 @@
+{
+  "name": "sumit",
+  "owner": {
+    "name": "SUMIT"
+  },
+  "plugins": [
+    {
+      "name": "sumit",
+      "source": "./",
+      "description": "Skill for using the SUMIT MCP efficiently."
+    }
+  ]
+}
